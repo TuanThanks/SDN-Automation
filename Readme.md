@@ -5,7 +5,7 @@
 Automated network policy management 
 using Software define network
 
-##Technologies
+## Technologies
 
 Ryu controller
 Openvswitch
@@ -14,7 +14,7 @@ docker
 open flow
 mininet
 
-##Project structure
+## Project structure
 
 - docs/ :documentation
 - controller/ :SDN controller
@@ -23,7 +23,7 @@ mininet
   
 
 
-##Getting started
+## Getting started
 
 -make install	: To download necessary package 
 -make check	: To check status tools
